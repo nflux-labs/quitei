@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quitei — Termos de Uso / Terms of Service</title>
+<style>
+  :root {
+    --bg: #121212;
+    --surface: #1c1c1e;
+    --border: #2e2e30;
+    --text: #e8e8ea;
+    --text-muted: #a3a3a7;
+    --accent: #4d8dff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+    line-height: 1.65;
+    background: var(--bg);
+    color: var(--text);
+  }
+  h1 { font-size: 1.6em; margin-bottom: 0; }
+  h2 { font-size: 1.15em; margin-top: 2em; border-bottom: 1px solid var(--border); padding-bottom: 6px; color: var(--text); }
+  .updated { color: var(--text-muted); font-size: 0.95em; margin-top: 4px; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--text-muted); font-size: 0.9em; }
+
+  /* Chave PT/EN — pílula com duas opções, uma ativa por vez */
+  .lang-toggle {
+    display: inline-flex;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    margin-bottom: 28px;
+    gap: 2px;
+  }
+  .lang-toggle button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.9em;
+    font-weight: 600;
+    padding: 7px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .lang-toggle button.active {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .lang-block { display: none; }
+  .lang-block.active { display: block; }
+</style>
+</head>
+<body>
+
+<div class="lang-toggle" role="group" aria-label="Idioma / Language">
+  <button type="button" id="btn-pt" class="active" onclick="setLang('pt')">Português</button>
+  <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<section id="block-pt" class="lang-block active" lang="pt-BR">
+<h1>Termos de Uso — Quitei</h1>
+<p class="updated">Última atualização: 25 de dezembro de 2026</p>
+
+<p>
+Estes Termos de Uso regem o uso do aplicativo <strong>Quitei</strong>,
+desenvolvido pela <strong>nFlux Labs</strong>. Ao instalar ou usar o app,
+você concorda com eles. Se não concordar, não use o app. O tratamento de
+dados está descrito na nossa Política de Privacidade.
+</p>
+
+<h2>1. O que é o Quitei</h2>
+<p>
+O Quitei é uma ferramenta para <strong>organizar e acompanhar dívidas</strong>:
+cadastro de dívidas, parcelas, pagamentos, cartões, lembretes, gráficos e
+simuladores de planejamento. Os dados ficam no seu aparelho.
+</p>
+
+<h2>2. Não é aconselhamento financeiro</h2>
+<p>
+O Quitei é apenas uma ferramenta de organização. Pontuações, gráficos,
+estratégias de quitação, simulações e demais cálculos são
+<strong>estimativas informativas</strong> e podem diferir dos valores reais
+cobrados por bancos, cartões ou credores (juros, multas, tarifas, datas e
+arredondamentos). O app não oferece aconselhamento financeiro, jurídico,
+contábil nem de crédito, e não substitui um profissional. Confira sempre os
+valores e datas com o credor.
+</p>
+
+<h2>3. Quem pode usar</h2>
+<p>
+O app tem classificação indicativa de <strong>14 anos</strong>. Menores de 18
+anos devem usá-lo com o conhecimento dos pais ou responsáveis. Você é
+responsável por usar o app de acordo com a lei do seu país.
+</p>
+
+<h2>4. Seus dados e seus backups</h2>
+<ul>
+<li>Os dados que você cadastra ficam no seu aparelho e são de sua responsabilidade e propriedade.</li>
+<li>Você é responsável por manter cópias de segurança. O backup manual (Exportar/Importar backup) salva dívidas, parcelas, pagamentos, cartões, formas de pagamento e categorias; <strong>não</strong> inclui renda, metas, notas do planejamento nem configurações.</li>
+<li>Importar um backup <strong>substitui</strong> os dados cadastrados no app naquele momento, e isso não pode ser desfeito.</li>
+<li>Desinstalar o app, apagar seus dados ou perder o aparelho pode apagar tudo o que não tiver cópia. O backup automático do Android, quando ativo, é gerenciado pelo Google.</li>
+</ul>
+
+<h2>5. Quitei Pro (assinatura)</h2>
+<ul>
+<li>O Quitei Pro libera recursos adicionais mediante <strong>assinatura</strong>, vendida exclusivamente pelo <strong>Google Play</strong>. Preço, moeda, impostos e período de cobrança são exibidos no Google Play antes da compra.</li>
+<li>Cobrança, renovação automática, cancelamento e reembolso seguem as regras e os termos do <strong>Google Play</strong>. Você pode cancelar a qualquer momento nas assinaturas da sua conta do Google Play; o acesso Pro continua até o fim do período já pago.</li>
+<li>Não recebemos nem guardamos os dados do seu cartão ou da sua conta de pagamento.</li>
+<li>Os recursos do plano Pro podem ser ajustados com o tempo, sem prejudicar o período já pago.</li>
+</ul>
+
+<h2>6. Propriedade intelectual</h2>
+<p>
+O app, seu código, textos, ícones e design pertencem à nFlux Labs ou aos
+respectivos licenciadores. Você recebe uma licença pessoal, limitada,
+revogável e não exclusiva para usar o app. É proibido copiar, modificar,
+descompilar, redistribuir ou revender o app, exceto no que a lei permitir.
+</p>
+
+<h2>7. Disponibilidade e alterações do app</h2>
+<p>
+Buscamos manter o app funcionando e atualizado, mas ele é fornecido
+<strong>no estado em que se encontra</strong>, e podem ocorrer falhas,
+interrupções ou mudanças de recursos. Podemos atualizar, alterar ou
+descontinuar funcionalidades quando necessário.
+</p>
+
+<h2>8. Limitação de responsabilidade</h2>
+<p>
+Na máxima extensão permitida pela lei, a nFlux Labs não responde por perdas
+decorrentes de decisões financeiras tomadas com base no app, de erros de
+digitação ou de cálculo, de perda de dados sem cópia de segurança, ou de
+indisponibilidade do app. Nada nestes Termos exclui ou limita direitos que a
+lei garante ao consumidor e que não possam ser afastados por contrato.
+</p>
+
+<h2>9. Direitos do consumidor</h2>
+<p>
+Se você é consumidor, os direitos que a lei de proteção ao consumidor do seu
+país garante (por exemplo, o Código de Defesa do Consumidor no Brasil, ou as
+leis de consumo do Espaço Econômico Europeu e do Reino Unido) continuam
+valendo e não são afetados por estes Termos.
+</p>
+
+<h2>10. Mudanças nestes Termos</h2>
+<p>
+Podemos atualizar estes Termos. A data de “Última atualização” no topo
+indica a versão vigente. O uso do app depois da mudança significa que você
+concorda com a nova versão. Se a mudança for relevante, avisaremos pelo
+próprio app ou pela página do app no Google Play.
+</p>
+
+<h2>11. Lei aplicável</h2>
+<p>
+Estes Termos são regidos pelas leis do Brasil. Se você é consumidor, o foro
+é o do seu domicílio, quando a lei assim determinar.
+</p>
+
+<h2>12. Contato</h2>
+<p>
+Dúvidas sobre estes Termos? Escreva para
+<a href="mailto:nflux.labs@gmail.com">nflux.labs@gmail.com</a>.
+</p>
+</section>
+
+<section id="block-en" class="lang-block" lang="en">
+<h1>Terms of Service — Quitei</h1>
+<p class="updated">Last updated: December 25, 2026</p>
+
+<p>
+These Terms of Service govern your use of the <strong>Quitei</strong> app,
+developed by <strong>nFlux Labs</strong>. By installing or using the app you
+agree to them. If you do not agree, do not use the app. How data is handled
+is described in our Privacy Policy.
+</p>
+
+<h2>1. What Quitei is</h2>
+<p>
+Quitei is a tool to <strong>organize and track debts</strong>: debts,
+installments, payments, cards, reminders, charts and planning simulators.
+Your data stays on your device.
+</p>
+
+<h2>2. Not financial advice</h2>
+<p>
+Quitei is only an organization tool. Scores, charts, payoff strategies,
+simulations and other calculations are <strong>informational estimates</strong>
+and may differ from the amounts actually charged by banks, card issuers or
+creditors (interest, fees, penalties, dates and rounding). The app does not
+provide financial, legal, accounting or credit advice and does not replace a
+professional. Always confirm amounts and dates with your creditor.
+</p>
+
+<h2>3. Who can use it</h2>
+<p>
+The app is rated <strong>14+</strong>. Users under 18 should use it with the
+knowledge of a parent or guardian. You are responsible for using the app in
+accordance with the law of your country.
+</p>
+
+<h2>4. Your data and backups</h2>
+<ul>
+<li>The data you enter stays on your device and is your responsibility and property.</li>
+<li>You are responsible for keeping backups. The manual backup (Export/Import backup) saves debts, installments, payments, cards, payment methods and categories; it does <strong>not</strong> include income, goals, planning notes or settings.</li>
+<li>Importing a backup <strong>replaces</strong> the data registered in the app at that moment, and this cannot be undone.</li>
+<li>Uninstalling the app, clearing its data or losing the device may erase anything that has no backup. Android automatic backup, when enabled, is managed by Google.</li>
+</ul>
+
+<h2>5. Quitei Pro (subscription)</h2>
+<ul>
+<li>Quitei Pro unlocks additional features through a <strong>subscription</strong> sold exclusively through <strong>Google Play</strong>. Price, currency, taxes and billing period are shown in Google Play before you buy.</li>
+<li>Billing, automatic renewal, cancellation and refunds follow the rules and terms of <strong>Google Play</strong>. You can cancel at any time in the subscriptions of your Google Play account; Pro access continues until the end of the period already paid.</li>
+<li>We do not receive or store your card or payment account details.</li>
+<li>Pro features may be adjusted over time, without affecting the period already paid.</li>
+</ul>
+
+<h2>6. Intellectual property</h2>
+<p>
+The app, its code, texts, icons and design belong to nFlux Labs or its
+licensors. You receive a personal, limited, revocable, non-exclusive licence
+to use the app. You may not copy, modify, decompile, redistribute or resell
+the app, except as the law allows.
+</p>
+
+<h2>7. Availability and changes to the app</h2>
+<p>
+We try to keep the app working and up to date, but it is provided
+<strong>as is</strong>, and faults, interruptions or feature changes may
+occur. We may update, change or discontinue features when necessary.
+</p>
+
+<h2>8. Limitation of liability</h2>
+<p>
+To the maximum extent permitted by law, nFlux Labs is not liable for losses
+arising from financial decisions made based on the app, from typing or
+calculation errors, from loss of data without a backup, or from the app being
+unavailable. Nothing in these Terms excludes or limits rights that the law
+grants to consumers and that cannot be waived by contract.
+</p>
+
+<h2>9. Consumer rights</h2>
+<p>
+If you are a consumer, the rights granted by the consumer protection law of
+your country (for example, Brazil's Consumer Defense Code, or consumer law in
+the European Economic Area and the United Kingdom) remain in force and are not
+affected by these Terms.
+</p>
+
+<h2>10. Changes to these Terms</h2>
+<p>
+We may update these Terms. The “Last updated” date at the top shows the
+current version. Using the app after a change means you accept the new
+version. If a change is significant, we will let you know in the app or on
+the app's Google Play page.
+</p>
+
+<h2>11. Governing law</h2>
+<p>
+These Terms are governed by the laws of Brazil. If you are a consumer, the
+courts of your place of residence have jurisdiction where the law so provides.
+</p>
+
+<h2>12. Contact</h2>
+<p>
+Questions about these Terms? Write to
+<a href="mailto:nflux.labs@gmail.com">nflux.labs@gmail.com</a>.
+</p>
+</section>
+
+<footer>
+Quitei — nFlux Labs
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('block-pt').classList.toggle('active', lang === 'pt');
+    document.getElementById('block-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    try { localStorage.setItem('quitei-terms-lang', lang); } catch (e) {}
+  }
+  (function () {
+    try {
+      var saved = localStorage.getItem('quitei-terms-lang');
+      if (saved === 'en') setLang('en');
+    } catch (e) {}
+  })();
+</script>
+
+</body>
+</html>
